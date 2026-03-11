@@ -1,0 +1,25 @@
+:root{
+    /*цветовые палитры*/
+    --color: #172432;
+    --color-white: #FFFFFF;
+    --accent-color: #FF7757;
+    --second-color: #FFF8F1;
+    --text-muted: #767E86;
+    --stars-color:  #FFC107;
+
+    /*типография*/
+    --ff: "Rubik", sans-serif;
+    --title-ff: "Playfair Display", sans-serif;
+    --second-ff: "Mulish", sans-serif;
+
+    --size: 18px;
+    --title-size: 64px;
+    --second-size: clamp(1.125rem, 1.0556rem + 0.3704vw, 1.5rem);;
+
+    --br: 26px;
+
+    --titles_widht: 1352px;
+    --container: 1556px;
+
+
+}

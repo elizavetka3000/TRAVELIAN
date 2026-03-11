@@ -1,0 +1,114 @@
+@media screen and (max-width: 1152px){
+    :root{
+        --titles_widht: 884px;
+        --container: 1088px;
+    }
+
+    .welcome_block .hero_block .titles .title{
+        font-size: clamp(2.5rem, 2.2rem + 1.5vw, 4rem);
+    }
+
+
+    .popular_block .btn, .blog_block .btn, .tours_block .btn, .gallery_block .btn, .feedback_block .btn {
+        padding: 20px 28px;
+    }
+
+    .offer_block .btns .btn{
+        padding: 20px 28px;
+    }
+
+    .ticket_form .btn{
+        padding: 40px 20px;
+        width: 170px;
+        height: 175px;
+    }
+
+    .inputs{
+        padding: 55px 100px 55px 0;
+    }
+
+    .inputs input{
+        width: 158px;
+        font-size: 16px;
+    }
+
+    .offer{
+        min-width: 341px;
+        height: max-content;
+    }
+
+    .offer .offer_desc{
+        padding: 24px;
+    }
+
+    .offer .offer_desc .btn{
+        padding: 16px 24px;
+    }
+
+    .gallery_block .g_slider img {
+        width: 248px;
+        height: 351px;
+    }
+
+    .feedback_block .feedback_slider .feedback {
+        width: 500px;
+    }
+
+    .blog img{
+        width: 528px;
+        height: 686px;
+        min-width: 100%;
+    }
+
+    .blog{
+        grid-template-columns: repeat(2, 528px);
+    }
+
+    .blog .content{
+        gap: 24px;
+    }
+
+    .blog .content .text{
+        line-height: 2.33;
+        font-size: 18px;
+    }
+
+    .blog .content .title{
+        font-size: 54px;
+    }
+
+    .tour_slider .tour{
+        width: 250px;
+        height: 100%;
+    }
+
+    .tour_slider .tour .tour_img{
+        height: 350px;
+    }
+
+    .tour_slider{
+        height: 496px;
+    }
+
+    .tour_slider .tour .tour_info .city{
+        text-wrap: nowrap;
+    }
+
+    .s_wrapper{
+        width: 1080px;
+        padding: 60px 40px;
+        justify-content: space-between;
+        gap: 60px;
+    }
+
+    .s_wrapper .s_title{
+        font-size: 54px;
+    }
+
+
+
+
+
+
+
+}

@@ -1,0 +1,47 @@
+@media screen and (max-width: 1440px){
+    :root{
+        --titles_widht: 1166px;
+        --container: 1376px;
+    }
+
+    .welcome_block{
+        background-position: 0 950px;
+    }
+
+    .slider_nav{
+        right: 0;
+    }
+
+    .popular_block .btn, .blog_block .btn, .tours_block .btn, .gallery_block .btn, .feedback_block .btn {
+        padding: 20px 28px;
+    }
+
+    .offer_block .btns .btn{
+        padding: 20px 28px;
+    }
+
+    .ticket_form .btn{
+        padding: 60px 20px;
+    }
+
+    .inputs input{
+        width: 195px;
+    }
+
+    .offer{
+        min-width: 437px;
+    }
+
+    .gallery_block .g_slider img {
+        width: 320px;
+        height: 469px;
+    }
+
+    .feedback_block .feedback_slider .feedback {
+        width: 562px;
+    }
+
+
+
+
+}

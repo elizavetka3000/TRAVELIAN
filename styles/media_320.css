@@ -1,0 +1,41 @@
+@media screen and (max-width: 320px){
+    :root{
+        --titles_widht: 288px;
+        --container: 288px;
+    }
+
+    .welcome_block{
+        background-position: 0 1133px;
+        height: max-content;
+    }
+
+    .hero_block .slider_nav{
+        display: none;
+    }
+
+   .hero_block{
+       gap: 100px;
+       margin-top: 100px;
+   }
+
+   .ticket_form{
+       border-radius: var(--br);
+       flex-direction: column;
+   }
+
+   .ticket_form .inputs{
+       display: flex;
+       flex-direction: column;
+       padding: 20px 20px 80px;
+       width: 100%;
+   }
+
+   .ticket_form .inputs input{
+       width: 248px;
+       height: max-content;
+   }
+
+   .ticket_form:before{
+       display: none;
+   }
+}
